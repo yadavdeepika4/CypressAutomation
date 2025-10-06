@@ -1,0 +1,99 @@
+{
+  "validUser": {
+    "firstName": "John",
+    "lastName": "Wick",
+    "address": {
+      "street": "123 Street",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001"
+    },
+    "phoneNumber": "1234567890",
+    "ssn": "123-45-6789",
+    "username": "johnwick",
+    "password": "Password123"
+  },
+  "existingUser": {
+    "firstName": "John",
+    "lastName": "Wick",
+    "address": {
+      "street": "123 Street",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001"
+    },
+    "phoneNumber": "1234567890",
+    "ssn": "123-45-6789",
+    "username": "johnwick",
+    "password": "Password123"
+  },
+  "alternativeUsers": [
+    {
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "address": {
+        "street": "456 Oak Avenue",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zipCode": "90210"
+      },
+      "phoneNumber": "9876543210",
+      "ssn": "987-65-4321",
+      "username": "janedoe",
+      "password": "SecurePass456"
+    },
+    {
+      "firstName": "Mike",
+      "lastName": "Smith",
+      "address": {
+        "street": "789 Pine Road",
+        "city": "Chicago",
+        "state": "IL",
+        "zipCode": "60601"
+      },
+      "phoneNumber": "5551234567",
+      "ssn": "555-12-3456",
+      "username": "mikesmith",
+      "password": "TestPass789"
+    }
+  ],
+  "invalidData": {
+    "emptyFields": {
+      "firstName": "",
+      "lastName": "",
+      "address": {
+        "street": "",
+        "city": "",
+        "state": "",
+        "zipCode": ""
+      },
+      "phoneNumber": "",
+      "ssn": "",
+      "username": "",
+      "password": ""
+    },
+    "invalidFormats": {
+      "firstName": "John123",
+      "lastName": "Wick!@#",
+      "address": {
+        "street": "123 Street",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "invalid"
+      },
+      "phoneNumber": "invalid-phone",
+      "ssn": "invalid-ssn",
+      "username": "user@name",
+      "password": "123"
+    }
+  },
+  "messages": {
+    "successMessage": "Your account was created successfully. You are now logged in.",
+    "usernameExistsError": "This username already exists.",
+    "invalidFieldError": "Please enter a valid value"
+  },
+  "urls": {
+    "baseUrl": "https://parabank.parasoft.com/parabank/index.htm",
+    "registerUrl": "https://parabank.parasoft.com/parabank/register.htm"
+  }
+}
