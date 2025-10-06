@@ -27,6 +27,7 @@ describe('Re-registration Test', () => {
     cy.get("input[id='customer\\.password']").type(testData.existingUser.password);
     cy.get("input[id='repeatedPassword']").type(testData.existingUser.password);
     
+    
     // Submit the registration form
     cy.get("input.button[value='Register']").click();
     
