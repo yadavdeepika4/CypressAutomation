@@ -85,12 +85,62 @@
       "ssn": "invalid-ssn",
       "username": "user@name",
       "password": "123"
+    },
+    "tooLongFields": {
+      "firstName": "ThisIsAVeryLongFirstNameThatExceedsNormalLimitsAndShouldCauseValidationErrors",
+      "lastName": "ThisIsAVeryLongLastNameThatExceedsNormalLimitsAndShouldCauseValidationErrors",
+      "address": {
+        "street": "ThisIsAVeryLongStreetAddressThatExceedsNormalLimitsAndShouldCauseValidationErrorsForTheStreetField",
+        "city": "ThisIsAVeryLongCityNameThatExceedsNormalLimits",
+        "state": "ThisIsAVeryLongStateName",
+        "zipCode": "1234567890123456789"
+      },
+      "phoneNumber": "12345678901234567890",
+      "ssn": "123-45-6789-123-456",
+      "username": "ThisIsAVeryLongUsernameThatExceedsNormalLimitsAndShouldCauseValidationErrors",
+      "password": "ThisIsAVeryLongPasswordThatExceedsNormalLimitsAndShouldCauseValidationErrors"
+    },
+    "specialCharacters": {
+      "firstName": "John@#$%",
+      "lastName": "Wick&*()_+",
+      "address": {
+        "street": "123 Street!@#",
+        "city": "New York$%^",
+        "state": "NY&*()",
+        "zipCode": "10001@#$"
+      },
+      "phoneNumber": "123-456-7890!@#",
+      "ssn": "123-45-6789!@#",
+      "username": "user@name#$%",
+      "password": "Password@#$%123"
+    },
+    "numericsOnly": {
+      "firstName": "12345",
+      "lastName": "67890",
+      "address": {
+        "street": "123456",
+        "city": "78901",
+        "state": "12",
+        "zipCode": "10001"
+      },
+      "phoneNumber": "1234567890",
+      "ssn": "123456789",
+      "username": "123456789",
+      "password": "123456789"
     }
   },
   "messages": {
     "successMessage": "Your account was created successfully. You are now logged in.",
     "usernameExistsError": "This username already exists.",
-    "invalidFieldError": "Please enter a valid value"
+    "invalidFieldError": "Please enter a valid value",
+    "requiredFieldError": "This field is required.",
+    "passwordMismatchError": "Passwords did not match.",
+    "invalidPhoneError": "Please enter a valid phone number.",
+    "invalidSSNError": "Please enter a valid Social Security Number.",
+    "invalidZipCodeError": "Please enter a valid zip code.",
+    "passwordTooShortError": "Password must be at least 6 characters.",
+    "invalidUsernameError": "Username contains invalid characters.",
+    "fieldTooLongError": "This field is too long."
   },
   "urls": {
     "baseUrl": "https://parabank.parasoft.com/parabank/index.htm",
